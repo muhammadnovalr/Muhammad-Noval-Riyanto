@@ -8,8 +8,8 @@ body {
   font-family: 'Inter', sans-serif;
 }
 
-/* =========================================================
-   AREA KREASI CSS TAMBAHAN
-   Kamu bebas menambahkan aturan CSS sendiri di bawah sini
-   (Contoh: efek smooth scroll, warna background kustom, dll)
-   ========================================================= */
+/* Mengatur efek Smooth Scroll saat klik menu navigasi */
+html {
+  scroll-behavior: smooth;
+}
+  
